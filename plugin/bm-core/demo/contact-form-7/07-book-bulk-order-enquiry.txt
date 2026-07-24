@@ -1,0 +1,69 @@
+TITLE: Book or Bulk Order Enquiry
+SLUG: book-bulk-order-enquiry
+
+FORM
+-----
+<p class="bm-form-intro">Ask about a publication, organisational reading programme, or potential bulk order. Prices and availability are confirmed separately.</p>
+<div class="bm-form-grid">
+<div class="bm-field"><label for="book-name">Contact name <span class="bm-required">required</span></label>[text* contact-name id:book-name autocomplete:name]</div>
+<div class="bm-field"><label for="book-org">Organisation</label>[text organisation id:book-org autocomplete:organization]</div>
+<div class="bm-field"><label for="book-email">Email <span class="bm-required">required</span></label>[email* contact-email id:book-email autocomplete:email]</div>
+<div class="bm-field"><label for="book-phone">Phone</label>[tel contact-phone id:book-phone autocomplete:tel]</div>
+<div class="bm-field"><label for="book-title">Book title or topic <span class="bm-required">required</span></label>[text* book-title id:book-title]</div>
+<div class="bm-field"><label for="book-quantity">Estimated quantity</label>[number quantity id:book-quantity min:1 max:100000]</div>
+<div class="bm-field"><label for="book-country">Delivery country or region</label>[text destination id:book-country autocomplete:country-name]</div>
+<div class="bm-field"><label for="book-date">Required by</label>[date required-date id:book-date min:today]</div>
+<div class="bm-field"><label for="book-format">Preferred format</label>[select preferred-format id:book-format first_as_label "No preference" "Print" "Digital" "Either"]</div>
+</div>
+<div class="bm-field"><label for="book-purpose">Purpose or programme context</label>[textarea order-context id:book-purpose 20x5 maxlength:1800]</div>
+<div class="bm-field bm-field--consent">[acceptance privacy-consent] I understand that this is an enquiry and does not confirm pricing, stock, or fulfilment. I consent as described in the <a href="/privacy-policy/">privacy notice</a>. [/acceptance]</div>
+[submit class:bm-form-submit "Submit book enquiry"]
+
+MAIL
+----
+To: [_site_admin_email]
+From: [_site_title] <wordpress@[_site_domain]>
+Subject: Book enquiry — [book-title] — [quantity]
+Additional headers:
+Reply-To: [contact-name] <[contact-email]>
+Message body:
+BOOK / BULK ORDER ENQUIRY
+Contact: [contact-name]
+Organisation: [organisation]
+Email: [contact-email]
+Phone: [contact-phone]
+Book/title: [book-title]
+Quantity: [quantity]
+Destination: [destination]
+Required by: [required-date]
+Format: [preferred-format]
+
+Context:
+[order-context]
+
+Consent: [privacy-consent]
+Source: [_url]
+Submitted: [_date] [_time]
+
+MAIL (2)
+--------
+To: [contact-email]
+From: [_site_title] <wordpress@[_site_domain]>
+Subject: Your book enquiry has been received
+Message body:
+Hello [contact-name],
+
+Thank you for your enquiry about [book-title]. The team will review the requested quantity, format, destination, and timing before responding.
+
+This acknowledgement does not confirm price, availability, or fulfilment.
+
+Regards,
+Benson Mukandiwa’s team
+
+MESSAGES
+--------
+Sender's message was sent successfully: Your book or bulk order enquiry has been received.
+Sender's message failed to send: Your enquiry could not be sent. Please try again or use the published contact details.
+Validation errors occurred: Please review the highlighted contact and order details.
+Terms and conditions: Please confirm the enquiry and privacy statement before submitting.
+

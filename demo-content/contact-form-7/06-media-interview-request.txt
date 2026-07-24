@@ -1,0 +1,73 @@
+TITLE: Media or Interview Request
+SLUG: media-interview-request
+
+FORM
+-----
+<p class="bm-form-intro">For interviews, podcasts, articles, broadcast appearances, and expert commentary.</p>
+<div class="bm-form-grid">
+<div class="bm-field"><label for="media-name">Contact name <span class="bm-required">required</span></label>[text* contact-name id:media-name autocomplete:name]</div>
+<div class="bm-field"><label for="media-outlet">Publication, outlet, or programme <span class="bm-required">required</span></label>[text* media-outlet id:media-outlet autocomplete:organization]</div>
+<div class="bm-field"><label for="media-email">Work email <span class="bm-required">required</span></label>[email* contact-email id:media-email autocomplete:email]</div>
+<div class="bm-field"><label for="media-phone">Phone</label>[tel contact-phone id:media-phone autocomplete:tel]</div>
+<div class="bm-field"><label for="media-format">Format <span class="bm-required">required</span></label>[select* media-format id:media-format first_as_label "Choose a format" "Written interview" "Podcast" "Radio" "Television or video" "Panel" "Expert commentary" "Other"]</div>
+<div class="bm-field"><label for="media-deadline">Deadline or proposed date</label>[date deadline id:media-deadline min:today]</div>
+<div class="bm-field"><label for="media-live">Live or recorded?</label>[select live-recorded id:media-live first_as_label "Choose one" "Live" "Recorded" "Written" "Not confirmed"]</div>
+<div class="bm-field"><label for="media-link">Outlet website</label>[url outlet-url id:media-link]</div>
+</div>
+<div class="bm-field"><label for="media-topic">Topic and editorial angle <span class="bm-required">required</span></label>[textarea* media-topic id:media-topic 20x6 maxlength:2200]</div>
+<div class="bm-field"><label for="media-audience">Audience and expected reach</label>[textarea audience-context id:media-audience 20x4 maxlength:1400]</div>
+<div class="bm-field bm-field--consent">[acceptance privacy-consent] I consent to the use of my information to assess and respond to this media request, as described in the <a href="/privacy-policy/">privacy notice</a>. [/acceptance]</div>
+[submit class:bm-form-submit "Submit media request"]
+
+MAIL
+----
+To: [_site_admin_email]
+From: [_site_title] <wordpress@[_site_domain]>
+Subject: Media request — [media-format] — [media-outlet]
+Additional headers:
+Reply-To: [contact-name] <[contact-email]>
+Message body:
+MEDIA / INTERVIEW REQUEST
+Contact: [contact-name]
+Outlet/programme: [media-outlet]
+Outlet URL: [outlet-url]
+Email: [contact-email]
+Phone: [contact-phone]
+Format: [media-format]
+Live/recorded: [live-recorded]
+Deadline/date: [deadline]
+
+Topic and angle:
+[media-topic]
+
+Audience/reach:
+[audience-context]
+
+Consent: [privacy-consent]
+Source: [_url]
+Submitted: [_date] [_time]
+
+MAIL (2)
+--------
+To: [contact-email]
+From: [_site_title] <wordpress@[_site_domain]>
+Subject: Your media request has been received
+Message body:
+Hello [contact-name],
+
+Thank you for considering Benson for [media-outlet]. The team will review the topic, format, and deadline before responding.
+
+Deadline or proposed date: [deadline]
+
+This acknowledgement does not confirm participation.
+
+Regards,
+Benson Mukandiwa’s team
+
+MESSAGES
+--------
+Sender's message was sent successfully: Your media request has been received.
+Sender's message failed to send: Your request could not be sent. Please try again or use the published contact details.
+Validation errors occurred: Please review the highlighted media and contact details.
+Terms and conditions: Please accept the privacy statement before submitting.
+

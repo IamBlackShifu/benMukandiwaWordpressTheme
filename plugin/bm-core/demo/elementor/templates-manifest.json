@@ -1,0 +1,19 @@
+{
+  "version": "0.1.0",
+  "requires": ["Elementor Free", "BM Core"],
+  "templates": [
+    {"file":"home.json","title":"BM — Home","native_fallback":"front-page.php"},
+    {"file":"about.json","title":"BM — About","native_fallback":"templates/template-about.php"},
+    {"file":"services.json","title":"BM — Services","native_fallback":"templates/template-services.php"},
+    {"file":"speaking.json","title":"BM — Speaking","native_fallback":"templates/template-speaking.php"},
+    {"file":"consulting.json","title":"BM — Consulting","native_fallback":"templates/template-consulting.php"},
+    {"file":"books.json","title":"BM — Books","native_fallback":"templates/template-books.php"},
+    {"file":"credentials.json","title":"BM — Credentials","native_fallback":"templates/template-credentials.php"},
+    {"file":"media.json","title":"BM — Media","native_fallback":"templates/template-media.php"},
+    {"file":"contact.json","title":"BM — Contact","native_fallback":"templates/template-contact.php"},
+    {"file":"booking.json","title":"BM — Book Benson","native_fallback":"templates/template-booking.php"},
+    {"file":"thank-you.json","title":"BM — Thank You","native_fallback":"templates/template-thank-you.php"},
+    {"file":"campaign.json","title":"BM — Focused Campaign","native_fallback":"templates/template-campaign.php"},
+    {"file":"404.json","title":"BM — 404","native_fallback":"404.php"}
+  ]
+}

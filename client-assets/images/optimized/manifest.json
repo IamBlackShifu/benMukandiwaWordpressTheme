@@ -1,0 +1,689 @@
+{
+  "version": "0.1.0",
+  "generatedAt": "2026-07-21T06:37:36.792Z",
+  "images": [
+    {
+      "source": "images/1 (1).jpeg",
+      "slug": "recognition-thinkers360-top-25-customer-experience",
+      "role": "recognition",
+      "originalWidth": 417,
+      "originalHeight": 479,
+      "variants": [
+        {
+          "width": 417,
+          "jpeg": "client-assets/images/optimized/recognition-thinkers360-top-25-customer-experience/recognition-thinkers360-top-25-customer-experience-417w.jpg",
+          "webp": "client-assets/images/optimized/recognition-thinkers360-top-25-customer-experience/recognition-thinkers360-top-25-customer-experience-417w.webp",
+          "avif": "client-assets/images/optimized/recognition-thinkers360-top-25-customer-experience/recognition-thinkers360-top-25-customer-experience-417w.avif"
+        }
+      ]
+    },
+    {
+      "source": "client-assets/images/enhanced-source/benson-mukandiwa-executive-portrait-hero-v1.png",
+      "slug": "benson-mukandiwa-executive-portrait-hero",
+      "role": "hero",
+      "originalWidth": 1024,
+      "originalHeight": 1536,
+      "variants": [
+        {
+          "width": 417,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-417w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-417w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-417w.avif"
+        },
+        {
+          "width": 480,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-480w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-480w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-480w.avif"
+        },
+        {
+          "width": 600,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-600w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-600w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-600w.avif"
+        },
+        {
+          "width": 720,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-720w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-720w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-720w.avif"
+        },
+        {
+          "width": 768,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-768w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-768w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-768w.avif"
+        },
+        {
+          "width": 960,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-960w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-960w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-960w.avif"
+        },
+        {
+          "width": 1024,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-1024w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-1024w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-executive-portrait-hero/benson-mukandiwa-executive-portrait-hero-1024w.avif"
+        }
+      ]
+    },
+    {
+      "source": "images/1 (3).jpeg",
+      "slug": "benson-mukandiwa-facilitating-workshop",
+      "role": "workshop",
+      "originalWidth": 1080,
+      "originalHeight": 719,
+      "variants": [
+        {
+          "width": 417,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-417w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-417w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-417w.avif"
+        },
+        {
+          "width": 480,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-480w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-480w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-480w.avif"
+        },
+        {
+          "width": 600,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-600w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-600w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-600w.avif"
+        },
+        {
+          "width": 720,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-720w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-720w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-720w.avif"
+        },
+        {
+          "width": 768,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-768w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-768w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-768w.avif"
+        },
+        {
+          "width": 960,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-960w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-960w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-960w.avif"
+        },
+        {
+          "width": 1080,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-1080w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-1080w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-facilitating-workshop/benson-mukandiwa-facilitating-workshop-1080w.avif"
+        }
+      ]
+    },
+    {
+      "source": "images/1 (4).jpeg",
+      "slug": "recognition-thinkers360-top-50-culture",
+      "role": "recognition",
+      "originalWidth": 417,
+      "originalHeight": 479,
+      "variants": [
+        {
+          "width": 417,
+          "jpeg": "client-assets/images/optimized/recognition-thinkers360-top-50-culture/recognition-thinkers360-top-50-culture-417w.jpg",
+          "webp": "client-assets/images/optimized/recognition-thinkers360-top-50-culture/recognition-thinkers360-top-50-culture-417w.webp",
+          "avif": "client-assets/images/optimized/recognition-thinkers360-top-50-culture/recognition-thinkers360-top-50-culture-417w.avif"
+        }
+      ]
+    },
+    {
+      "source": "images/1 (5).jpeg",
+      "slug": "benson-mukandiwa-conference-panel",
+      "role": "speaking",
+      "originalWidth": 718,
+      "originalHeight": 534,
+      "variants": [
+        {
+          "width": 417,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-conference-panel/benson-mukandiwa-conference-panel-417w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-conference-panel/benson-mukandiwa-conference-panel-417w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-conference-panel/benson-mukandiwa-conference-panel-417w.avif"
+        },
+        {
+          "width": 480,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-conference-panel/benson-mukandiwa-conference-panel-480w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-conference-panel/benson-mukandiwa-conference-panel-480w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-conference-panel/benson-mukandiwa-conference-panel-480w.avif"
+        },
+        {
+          "width": 600,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-conference-panel/benson-mukandiwa-conference-panel-600w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-conference-panel/benson-mukandiwa-conference-panel-600w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-conference-panel/benson-mukandiwa-conference-panel-600w.avif"
+        },
+        {
+          "width": 718,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-conference-panel/benson-mukandiwa-conference-panel-718w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-conference-panel/benson-mukandiwa-conference-panel-718w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-conference-panel/benson-mukandiwa-conference-panel-718w.avif"
+        }
+      ]
+    },
+    {
+      "source": "images/1 (6).jpeg",
+      "slug": "recognition-cx-world-games-judge-2022",
+      "role": "recognition",
+      "originalWidth": 1280,
+      "originalHeight": 904,
+      "variants": [
+        {
+          "width": 417,
+          "jpeg": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-417w.jpg",
+          "webp": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-417w.webp",
+          "avif": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-417w.avif"
+        },
+        {
+          "width": 480,
+          "jpeg": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-480w.jpg",
+          "webp": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-480w.webp",
+          "avif": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-480w.avif"
+        },
+        {
+          "width": 600,
+          "jpeg": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-600w.jpg",
+          "webp": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-600w.webp",
+          "avif": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-600w.avif"
+        },
+        {
+          "width": 720,
+          "jpeg": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-720w.jpg",
+          "webp": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-720w.webp",
+          "avif": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-720w.avif"
+        },
+        {
+          "width": 768,
+          "jpeg": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-768w.jpg",
+          "webp": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-768w.webp",
+          "avif": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-768w.avif"
+        },
+        {
+          "width": 960,
+          "jpeg": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-960w.jpg",
+          "webp": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-960w.webp",
+          "avif": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-960w.avif"
+        },
+        {
+          "width": 1080,
+          "jpeg": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-1080w.jpg",
+          "webp": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-1080w.webp",
+          "avif": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-1080w.avif"
+        },
+        {
+          "width": 1200,
+          "jpeg": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-1200w.jpg",
+          "webp": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-1200w.webp",
+          "avif": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-1200w.avif"
+        },
+        {
+          "width": 1280,
+          "jpeg": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-1280w.jpg",
+          "webp": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-1280w.webp",
+          "avif": "client-assets/images/optimized/recognition-cx-world-games-judge-2022/recognition-cx-world-games-judge-2022-1280w.avif"
+        }
+      ]
+    },
+    {
+      "source": "images/1 (7).jpeg",
+      "slug": "benson-mukandiwa-outdoor-speech",
+      "role": "speaking",
+      "originalWidth": 682,
+      "originalHeight": 1024,
+      "variants": [
+        {
+          "width": 417,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-outdoor-speech/benson-mukandiwa-outdoor-speech-417w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-outdoor-speech/benson-mukandiwa-outdoor-speech-417w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-outdoor-speech/benson-mukandiwa-outdoor-speech-417w.avif"
+        },
+        {
+          "width": 480,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-outdoor-speech/benson-mukandiwa-outdoor-speech-480w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-outdoor-speech/benson-mukandiwa-outdoor-speech-480w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-outdoor-speech/benson-mukandiwa-outdoor-speech-480w.avif"
+        },
+        {
+          "width": 600,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-outdoor-speech/benson-mukandiwa-outdoor-speech-600w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-outdoor-speech/benson-mukandiwa-outdoor-speech-600w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-outdoor-speech/benson-mukandiwa-outdoor-speech-600w.avif"
+        },
+        {
+          "width": 682,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-outdoor-speech/benson-mukandiwa-outdoor-speech-682w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-outdoor-speech/benson-mukandiwa-outdoor-speech-682w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-outdoor-speech/benson-mukandiwa-outdoor-speech-682w.avif"
+        }
+      ]
+    },
+    {
+      "source": "images/1 (8).jpeg",
+      "slug": "benson-mukandiwa-workshop-speaker-portrait",
+      "role": "workshop",
+      "originalWidth": 719,
+      "originalHeight": 1080,
+      "variants": [
+        {
+          "width": 417,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-workshop-speaker-portrait/benson-mukandiwa-workshop-speaker-portrait-417w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-workshop-speaker-portrait/benson-mukandiwa-workshop-speaker-portrait-417w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-workshop-speaker-portrait/benson-mukandiwa-workshop-speaker-portrait-417w.avif"
+        },
+        {
+          "width": 480,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-workshop-speaker-portrait/benson-mukandiwa-workshop-speaker-portrait-480w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-workshop-speaker-portrait/benson-mukandiwa-workshop-speaker-portrait-480w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-workshop-speaker-portrait/benson-mukandiwa-workshop-speaker-portrait-480w.avif"
+        },
+        {
+          "width": 600,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-workshop-speaker-portrait/benson-mukandiwa-workshop-speaker-portrait-600w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-workshop-speaker-portrait/benson-mukandiwa-workshop-speaker-portrait-600w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-workshop-speaker-portrait/benson-mukandiwa-workshop-speaker-portrait-600w.avif"
+        },
+        {
+          "width": 719,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-workshop-speaker-portrait/benson-mukandiwa-workshop-speaker-portrait-719w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-workshop-speaker-portrait/benson-mukandiwa-workshop-speaker-portrait-719w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-workshop-speaker-portrait/benson-mukandiwa-workshop-speaker-portrait-719w.avif"
+        }
+      ]
+    },
+    {
+      "source": "images/1 (9).jpeg",
+      "slug": "recognition-thinkers360-top-voice-emea-2023",
+      "role": "recognition",
+      "originalWidth": 417,
+      "originalHeight": 479,
+      "variants": [
+        {
+          "width": 417,
+          "jpeg": "client-assets/images/optimized/recognition-thinkers360-top-voice-emea-2023/recognition-thinkers360-top-voice-emea-2023-417w.jpg",
+          "webp": "client-assets/images/optimized/recognition-thinkers360-top-voice-emea-2023/recognition-thinkers360-top-voice-emea-2023-417w.webp",
+          "avif": "client-assets/images/optimized/recognition-thinkers360-top-voice-emea-2023/recognition-thinkers360-top-voice-emea-2023-417w.avif"
+        }
+      ]
+    },
+    {
+      "source": "images/1 (10).jpeg",
+      "slug": "benson-mukandiwa-training-session",
+      "role": "workshop",
+      "originalWidth": 1080,
+      "originalHeight": 719,
+      "variants": [
+        {
+          "width": 417,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-417w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-417w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-417w.avif"
+        },
+        {
+          "width": 480,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-480w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-480w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-480w.avif"
+        },
+        {
+          "width": 600,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-600w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-600w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-600w.avif"
+        },
+        {
+          "width": 720,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-720w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-720w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-720w.avif"
+        },
+        {
+          "width": 768,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-768w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-768w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-768w.avif"
+        },
+        {
+          "width": 960,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-960w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-960w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-960w.avif"
+        },
+        {
+          "width": 1080,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-1080w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-1080w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-training-session/benson-mukandiwa-training-session-1080w.avif"
+        }
+      ]
+    },
+    {
+      "source": "images/1 (11).jpeg",
+      "slug": "benson-mukandiwa-presenting-workshop",
+      "role": "consulting",
+      "originalWidth": 1080,
+      "originalHeight": 719,
+      "variants": [
+        {
+          "width": 417,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-417w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-417w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-417w.avif"
+        },
+        {
+          "width": 480,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-480w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-480w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-480w.avif"
+        },
+        {
+          "width": 600,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-600w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-600w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-600w.avif"
+        },
+        {
+          "width": 720,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-720w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-720w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-720w.avif"
+        },
+        {
+          "width": 768,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-768w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-768w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-768w.avif"
+        },
+        {
+          "width": 960,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-960w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-960w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-960w.avif"
+        },
+        {
+          "width": 1080,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-1080w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-1080w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-presenting-workshop/benson-mukandiwa-presenting-workshop-1080w.avif"
+        }
+      ]
+    },
+    {
+      "source": "images/1 (12).jpeg",
+      "slug": "recognition-thinkers360-top-10-customer-loyalty",
+      "role": "recognition",
+      "originalWidth": 417,
+      "originalHeight": 479,
+      "variants": [
+        {
+          "width": 417,
+          "jpeg": "client-assets/images/optimized/recognition-thinkers360-top-10-customer-loyalty/recognition-thinkers360-top-10-customer-loyalty-417w.jpg",
+          "webp": "client-assets/images/optimized/recognition-thinkers360-top-10-customer-loyalty/recognition-thinkers360-top-10-customer-loyalty-417w.webp",
+          "avif": "client-assets/images/optimized/recognition-thinkers360-top-10-customer-loyalty/recognition-thinkers360-top-10-customer-loyalty-417w.avif"
+        }
+      ]
+    },
+    {
+      "source": "images/1 (13).jpeg",
+      "slug": "benson-mukandiwa-evening-emcee-watermarked",
+      "role": "speaking",
+      "originalWidth": 720,
+      "originalHeight": 1080,
+      "variants": [
+        {
+          "width": 417,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-evening-emcee-watermarked/benson-mukandiwa-evening-emcee-watermarked-417w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-evening-emcee-watermarked/benson-mukandiwa-evening-emcee-watermarked-417w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-evening-emcee-watermarked/benson-mukandiwa-evening-emcee-watermarked-417w.avif"
+        },
+        {
+          "width": 480,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-evening-emcee-watermarked/benson-mukandiwa-evening-emcee-watermarked-480w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-evening-emcee-watermarked/benson-mukandiwa-evening-emcee-watermarked-480w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-evening-emcee-watermarked/benson-mukandiwa-evening-emcee-watermarked-480w.avif"
+        },
+        {
+          "width": 600,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-evening-emcee-watermarked/benson-mukandiwa-evening-emcee-watermarked-600w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-evening-emcee-watermarked/benson-mukandiwa-evening-emcee-watermarked-600w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-evening-emcee-watermarked/benson-mukandiwa-evening-emcee-watermarked-600w.avif"
+        },
+        {
+          "width": 720,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-evening-emcee-watermarked/benson-mukandiwa-evening-emcee-watermarked-720w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-evening-emcee-watermarked/benson-mukandiwa-evening-emcee-watermarked-720w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-evening-emcee-watermarked/benson-mukandiwa-evening-emcee-watermarked-720w.avif"
+        }
+      ]
+    },
+    {
+      "source": "client-assets/images/enhanced-source/benson-mukandiwa-speaking-outdoor-v1.png",
+      "slug": "benson-mukandiwa-speaking-outdoor-feature",
+      "role": "speaking",
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "variants": [
+        {
+          "width": 417,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-417w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-417w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-417w.avif"
+        },
+        {
+          "width": 480,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-480w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-480w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-480w.avif"
+        },
+        {
+          "width": 600,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-600w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-600w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-600w.avif"
+        },
+        {
+          "width": 720,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-720w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-720w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-720w.avif"
+        },
+        {
+          "width": 768,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-768w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-768w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-768w.avif"
+        },
+        {
+          "width": 960,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-960w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-960w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-960w.avif"
+        },
+        {
+          "width": 1080,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-1080w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-1080w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-1080w.avif"
+        },
+        {
+          "width": 1200,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-1200w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-1200w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-1200w.avif"
+        },
+        {
+          "width": 1536,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-1536w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-1536w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-speaking-outdoor-feature/benson-mukandiwa-speaking-outdoor-feature-1536w.avif"
+        }
+      ]
+    },
+    {
+      "source": "images/1 (15).jpeg",
+      "slug": "recognition-thinkers360-top-25-open-source",
+      "role": "recognition",
+      "originalWidth": 417,
+      "originalHeight": 480,
+      "variants": [
+        {
+          "width": 417,
+          "jpeg": "client-assets/images/optimized/recognition-thinkers360-top-25-open-source/recognition-thinkers360-top-25-open-source-417w.jpg",
+          "webp": "client-assets/images/optimized/recognition-thinkers360-top-25-open-source/recognition-thinkers360-top-25-open-source-417w.webp",
+          "avif": "client-assets/images/optimized/recognition-thinkers360-top-25-open-source/recognition-thinkers360-top-25-open-source-417w.avif"
+        }
+      ]
+    },
+    {
+      "source": "images/1 (16).jpeg",
+      "slug": "benson-mukandiwa-conference-collage",
+      "role": "media",
+      "originalWidth": 600,
+      "originalHeight": 400,
+      "variants": [
+        {
+          "width": 417,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-conference-collage/benson-mukandiwa-conference-collage-417w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-conference-collage/benson-mukandiwa-conference-collage-417w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-conference-collage/benson-mukandiwa-conference-collage-417w.avif"
+        },
+        {
+          "width": 480,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-conference-collage/benson-mukandiwa-conference-collage-480w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-conference-collage/benson-mukandiwa-conference-collage-480w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-conference-collage/benson-mukandiwa-conference-collage-480w.avif"
+        },
+        {
+          "width": 600,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-conference-collage/benson-mukandiwa-conference-collage-600w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-conference-collage/benson-mukandiwa-conference-collage-600w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-conference-collage/benson-mukandiwa-conference-collage-600w.avif"
+        }
+      ]
+    },
+    {
+      "source": "images/1 (17).jpeg",
+      "slug": "recognition-cx-world-games-judge-2024",
+      "role": "recognition",
+      "originalWidth": 707,
+      "originalHeight": 1000,
+      "variants": [
+        {
+          "width": 417,
+          "jpeg": "client-assets/images/optimized/recognition-cx-world-games-judge-2024/recognition-cx-world-games-judge-2024-417w.jpg",
+          "webp": "client-assets/images/optimized/recognition-cx-world-games-judge-2024/recognition-cx-world-games-judge-2024-417w.webp",
+          "avif": "client-assets/images/optimized/recognition-cx-world-games-judge-2024/recognition-cx-world-games-judge-2024-417w.avif"
+        },
+        {
+          "width": 480,
+          "jpeg": "client-assets/images/optimized/recognition-cx-world-games-judge-2024/recognition-cx-world-games-judge-2024-480w.jpg",
+          "webp": "client-assets/images/optimized/recognition-cx-world-games-judge-2024/recognition-cx-world-games-judge-2024-480w.webp",
+          "avif": "client-assets/images/optimized/recognition-cx-world-games-judge-2024/recognition-cx-world-games-judge-2024-480w.avif"
+        },
+        {
+          "width": 600,
+          "jpeg": "client-assets/images/optimized/recognition-cx-world-games-judge-2024/recognition-cx-world-games-judge-2024-600w.jpg",
+          "webp": "client-assets/images/optimized/recognition-cx-world-games-judge-2024/recognition-cx-world-games-judge-2024-600w.webp",
+          "avif": "client-assets/images/optimized/recognition-cx-world-games-judge-2024/recognition-cx-world-games-judge-2024-600w.avif"
+        },
+        {
+          "width": 707,
+          "jpeg": "client-assets/images/optimized/recognition-cx-world-games-judge-2024/recognition-cx-world-games-judge-2024-707w.jpg",
+          "webp": "client-assets/images/optimized/recognition-cx-world-games-judge-2024/recognition-cx-world-games-judge-2024-707w.webp",
+          "avif": "client-assets/images/optimized/recognition-cx-world-games-judge-2024/recognition-cx-world-games-judge-2024-707w.avif"
+        }
+      ]
+    },
+    {
+      "source": "images/1 (18).jpeg",
+      "slug": "benson-mukandiwa-seamless-africa-panel",
+      "role": "media",
+      "originalWidth": 612,
+      "originalHeight": 1080,
+      "variants": [
+        {
+          "width": 417,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-seamless-africa-panel/benson-mukandiwa-seamless-africa-panel-417w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-seamless-africa-panel/benson-mukandiwa-seamless-africa-panel-417w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-seamless-africa-panel/benson-mukandiwa-seamless-africa-panel-417w.avif"
+        },
+        {
+          "width": 480,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-seamless-africa-panel/benson-mukandiwa-seamless-africa-panel-480w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-seamless-africa-panel/benson-mukandiwa-seamless-africa-panel-480w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-seamless-africa-panel/benson-mukandiwa-seamless-africa-panel-480w.avif"
+        },
+        {
+          "width": 600,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-seamless-africa-panel/benson-mukandiwa-seamless-africa-panel-600w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-seamless-africa-panel/benson-mukandiwa-seamless-africa-panel-600w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-seamless-africa-panel/benson-mukandiwa-seamless-africa-panel-600w.avif"
+        },
+        {
+          "width": 612,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-seamless-africa-panel/benson-mukandiwa-seamless-africa-panel-612w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-seamless-africa-panel/benson-mukandiwa-seamless-africa-panel-612w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-seamless-africa-panel/benson-mukandiwa-seamless-africa-panel-612w.avif"
+        }
+      ]
+    },
+    {
+      "source": "images/1 (19).jpeg",
+      "slug": "benson-mukandiwa-gulf-cx-awards-portrait",
+      "role": "profile",
+      "originalWidth": 800,
+      "originalHeight": 800,
+      "variants": [
+        {
+          "width": 417,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-gulf-cx-awards-portrait/benson-mukandiwa-gulf-cx-awards-portrait-417w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-gulf-cx-awards-portrait/benson-mukandiwa-gulf-cx-awards-portrait-417w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-gulf-cx-awards-portrait/benson-mukandiwa-gulf-cx-awards-portrait-417w.avif"
+        },
+        {
+          "width": 480,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-gulf-cx-awards-portrait/benson-mukandiwa-gulf-cx-awards-portrait-480w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-gulf-cx-awards-portrait/benson-mukandiwa-gulf-cx-awards-portrait-480w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-gulf-cx-awards-portrait/benson-mukandiwa-gulf-cx-awards-portrait-480w.avif"
+        },
+        {
+          "width": 600,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-gulf-cx-awards-portrait/benson-mukandiwa-gulf-cx-awards-portrait-600w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-gulf-cx-awards-portrait/benson-mukandiwa-gulf-cx-awards-portrait-600w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-gulf-cx-awards-portrait/benson-mukandiwa-gulf-cx-awards-portrait-600w.avif"
+        },
+        {
+          "width": 720,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-gulf-cx-awards-portrait/benson-mukandiwa-gulf-cx-awards-portrait-720w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-gulf-cx-awards-portrait/benson-mukandiwa-gulf-cx-awards-portrait-720w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-gulf-cx-awards-portrait/benson-mukandiwa-gulf-cx-awards-portrait-720w.avif"
+        },
+        {
+          "width": 768,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-gulf-cx-awards-portrait/benson-mukandiwa-gulf-cx-awards-portrait-768w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-gulf-cx-awards-portrait/benson-mukandiwa-gulf-cx-awards-portrait-768w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-gulf-cx-awards-portrait/benson-mukandiwa-gulf-cx-awards-portrait-768w.avif"
+        },
+        {
+          "width": 800,
+          "jpeg": "client-assets/images/optimized/benson-mukandiwa-gulf-cx-awards-portrait/benson-mukandiwa-gulf-cx-awards-portrait-800w.jpg",
+          "webp": "client-assets/images/optimized/benson-mukandiwa-gulf-cx-awards-portrait/benson-mukandiwa-gulf-cx-awards-portrait-800w.webp",
+          "avif": "client-assets/images/optimized/benson-mukandiwa-gulf-cx-awards-portrait/benson-mukandiwa-gulf-cx-awards-portrait-800w.avif"
+        }
+      ]
+    }
+  ],
+  "social": {
+    "width": 1200,
+    "height": 630,
+    "source": "client-assets/images/enhanced-source/benson-mukandiwa-speaking-outdoor-v1.png",
+    "jpeg": "client-assets/images/optimized/benson-mukandiwa-social-share/benson-mukandiwa-social-share-1200x630.jpg",
+    "webp": "client-assets/images/optimized/benson-mukandiwa-social-share/benson-mukandiwa-social-share-1200x630.webp",
+    "avif": "client-assets/images/optimized/benson-mukandiwa-social-share/benson-mukandiwa-social-share-1200x630.avif"
+  }
+}

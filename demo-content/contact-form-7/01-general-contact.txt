@@ -1,0 +1,66 @@
+TITLE: General Contact
+SLUG: general-contact
+
+FORM
+-----
+<div class="bm-form-grid">
+<div class="bm-field"><label for="general-name">Name <span class="bm-required">required</span></label>[text* user-name id:general-name autocomplete:name]</div>
+<div class="bm-field"><label for="general-organisation">Organisation</label>[text organisation id:general-organisation autocomplete:organization]</div>
+<div class="bm-field"><label for="general-email">Email <span class="bm-required">required</span></label>[email* user-email id:general-email autocomplete:email]</div>
+<div class="bm-field"><label for="general-phone">Phone</label>[tel user-phone id:general-phone autocomplete:tel]</div>
+</div>
+<div class="bm-field"><label for="general-purpose">What would you like to discuss? <span class="bm-required">required</span></label>[select* enquiry-purpose id:general-purpose first_as_label "Choose a purpose" "Speaking engagement" "Consulting or advisory" "Workshop or training" "Coaching" "Media or interview" "Books or bulk order" "Partnership or collaboration" "Other"]</div>
+<div class="bm-field"><label for="general-message">Message <span class="bm-required">required</span></label>[textarea* user-message id:general-message 20x7 maxlength:3000]</div>
+<div class="bm-field bm-field--consent">[acceptance privacy-consent] I understand that my information will be used to respond to this enquiry. I have read the <a href="/privacy-policy/">privacy notice</a>. [/acceptance]</div>
+[submit class:bm-form-submit "Send enquiry"]
+
+MAIL
+----
+To: [_site_admin_email]
+From: [_site_title] <wordpress@[_site_domain]>
+Subject: General enquiry — [enquiry-purpose] — [user-name]
+Additional headers:
+Reply-To: [user-name] <[user-email]>
+Message body:
+A new general enquiry has been submitted.
+
+Name: [user-name]
+Organisation: [organisation]
+Email: [user-email]
+Phone: [user-phone]
+Purpose: [enquiry-purpose]
+
+Message:
+[user-message]
+
+Privacy consent: [privacy-consent]
+Submitted from: [_url]
+Date/time: [_date] [_time]
+Remote IP: [_remote_ip]
+
+MAIL (2)
+--------
+To: [user-email]
+From: [_site_title] <wordpress@[_site_domain]>
+Subject: We received your enquiry
+Message body:
+Hello [user-name],
+
+Thank you for contacting Benson Mukandiwa’s team. Your enquiry has been received and will be reviewed before the team responds with the appropriate next step.
+
+This acknowledgement is not a booking confirmation or guarantee of availability.
+
+Your enquiry type: [enquiry-purpose]
+
+Regards,
+Benson Mukandiwa’s team
+[_site_url]
+
+MESSAGES
+--------
+Sender's message was sent successfully: Thank you. Your enquiry has been received. Please check your inbox for an acknowledgement.
+Sender's message failed to send: We could not send your enquiry. Please try again or use the published contact details.
+Validation errors occurred: Please review the highlighted fields and try again.
+Spam detected: The submission could not be accepted. Please try again without links or contact the team directly.
+Terms and conditions: Please confirm that you have read the privacy notice and agree to the stated use of your information.
+

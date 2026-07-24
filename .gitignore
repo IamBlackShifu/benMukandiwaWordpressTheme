@@ -1,0 +1,37 @@
+# Dependencies
+/node_modules/
+/vendor/
+
+# Generated release packages and temporary output
+*.zip
+/release/
+/tmp/
+/output/
+
+# Test, coverage and build caches
+/.phpunit.result.cache
+/.phpunit.cache/
+/coverage/
+/.cache/
+.eslintcache
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+/.idea/
+/.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and local databases
+*.log
+*.sqlite
+*.sqlite3
+
+# Keep any intentional demo ZIP fixtures if added later
+!/demo-content/**/*.zip

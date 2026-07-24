@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "engine": "Contact Form 7",
+  "recipient_placeholder": "[_site_admin_email]",
+  "forms": [
+    {"title":"General Contact","slug":"general-contact","file":"01-general-contact.txt","purpose":"Route general, partnership, and initially uncertain enquiries.","required_fields":["user-name","user-email","enquiry-purpose","user-message","privacy-consent"]},
+    {"title":"Speaking Booking Request","slug":"speaking-booking","file":"02-speaking-booking.txt","purpose":"Qualify keynote, conference, panel, corporate, and virtual speaking requests.","required_fields":["contact-name","organisation","contact-email","event-format","event-location","event-topic","privacy-consent"]},
+    {"title":"Consultation Request","slug":"consultation-request","file":"03-consultation-request.txt","purpose":"Qualify organisational consulting and advisory needs.","required_fields":["contact-name","organisation","contact-email","service-area","business-challenge","privacy-consent"]},
+    {"title":"Workshop or Training Request","slug":"workshop-training-request","file":"04-workshop-training-request.txt","purpose":"Scope facilitated workshops and training programmes.","required_fields":["contact-name","organisation","contact-email","workshop-focus","delivery-mode","learning-needs","privacy-consent"]},
+    {"title":"Individual Coaching Enquiry","slug":"coaching-enquiry","file":"05-coaching-enquiry.txt","purpose":"Assess coaching goals, fit, mode, and likely timing.","required_fields":["contact-name","contact-email","coaching-focus","coaching-goal","privacy-consent"]},
+    {"title":"Media or Interview Request","slug":"media-interview-request","file":"06-media-interview-request.txt","purpose":"Qualify editorial, broadcast, podcast, and commentary invitations.","required_fields":["contact-name","media-outlet","contact-email","media-format","media-topic","privacy-consent"]},
+    {"title":"Book or Bulk Order Enquiry","slug":"book-bulk-order-enquiry","file":"07-book-bulk-order-enquiry.txt","purpose":"Assess publication questions and potential bulk orders without promising stock or pricing.","required_fields":["contact-name","contact-email","book-title","privacy-consent"]}
+  ]
+}

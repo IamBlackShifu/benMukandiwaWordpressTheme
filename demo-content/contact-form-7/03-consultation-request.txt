@@ -1,0 +1,75 @@
+TITLE: Consultation Request
+SLUG: consultation-request
+
+FORM
+-----
+<p class="bm-form-intro">Tell us about the organisational challenge and the change you want to create.</p>
+<div class="bm-form-grid">
+<div class="bm-field"><label for="consult-name">Contact name <span class="bm-required">required</span></label>[text* contact-name id:consult-name autocomplete:name]</div>
+<div class="bm-field"><label for="consult-role">Job title</label>[text job-title id:consult-role autocomplete:organization-title]</div>
+<div class="bm-field"><label for="consult-org">Organisation <span class="bm-required">required</span></label>[text* organisation id:consult-org autocomplete:organization]</div>
+<div class="bm-field"><label for="consult-email">Work email <span class="bm-required">required</span></label>[email* contact-email id:consult-email autocomplete:email]</div>
+<div class="bm-field"><label for="consult-phone">Phone</label>[tel contact-phone id:consult-phone autocomplete:tel]</div>
+<div class="bm-field"><label for="consult-service">Area of interest <span class="bm-required">required</span></label>[select* service-area id:consult-service first_as_label "Choose an area" "Customer Experience" "Employee Experience" "Leadership advisory" "Culture transformation" "Business consulting" "Experience design and journeys" "Not sure yet"]</div>
+<div class="bm-field"><label for="consult-industry">Industry or sector</label>[text industry id:consult-industry]</div>
+<div class="bm-field"><label for="consult-timeline">Preferred start period</label>[select timeline id:consult-timeline first_as_label "Choose a period" "Within one month" "1–3 months" "3–6 months" "6+ months" "Exploratory"]</div>
+<div class="bm-field"><label for="consult-budget">Indicative budget range</label>[select budget-range id:consult-budget first_as_label "Prefer not to state yet" "Under USD 5,000" "USD 5,000–15,000" "USD 15,001–50,000" "USD 50,001+" "Request guidance"]</div>
+</div>
+<div class="bm-field"><label for="consult-challenge">What challenge are you trying to solve? <span class="bm-required">required</span></label>[textarea* business-challenge id:consult-challenge 20x6 maxlength:2500]</div>
+<div class="bm-field"><label for="consult-outcome">What would success look like?</label>[textarea desired-outcome id:consult-outcome 20x5 maxlength:2000]</div>
+<div class="bm-field bm-field--consent">[acceptance privacy-consent] I consent to the use of my information to assess and respond to this request, as described in the <a href="/privacy-policy/">privacy notice</a>. [/acceptance]</div>
+[submit class:bm-form-submit "Request a consultation"]
+
+MAIL
+----
+To: [_site_admin_email]
+From: [_site_title] <wordpress@[_site_domain]>
+Subject: Consultation request — [service-area] — [organisation]
+Additional headers:
+Reply-To: [contact-name] <[contact-email]>
+Message body:
+CONSULTATION REQUEST
+Contact: [contact-name], [job-title]
+Organisation: [organisation]
+Email: [contact-email]
+Phone: [contact-phone]
+Area: [service-area]
+Industry: [industry]
+Timeline: [timeline]
+Budget: [budget-range]
+
+Challenge:
+[business-challenge]
+
+Desired outcome:
+[desired-outcome]
+
+Consent: [privacy-consent]
+Source: [_url]
+Submitted: [_date] [_time]
+
+MAIL (2)
+--------
+To: [contact-email]
+From: [_site_title] <wordpress@[_site_domain]>
+Subject: Your consultation request has been received
+Message body:
+Hello [contact-name],
+
+Thank you for sharing [organisation]’s challenge. The team will review your request and respond with the most appropriate next step, which may include a discovery conversation.
+
+Area of interest: [service-area]
+Preferred timeline: [timeline]
+
+This acknowledgement does not confirm an engagement.
+
+Regards,
+Benson Mukandiwa’s team
+
+MESSAGES
+--------
+Sender's message was sent successfully: Your consultation request has been received.
+Sender's message failed to send: Your request could not be sent. Please try again or use the published contact details.
+Validation errors occurred: Please review the highlighted fields and try again.
+Terms and conditions: Please accept the privacy statement before submitting.
+

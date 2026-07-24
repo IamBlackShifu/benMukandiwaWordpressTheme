@@ -1,0 +1,76 @@
+TITLE: Workshop or Training Request
+SLUG: workshop-training-request
+
+FORM
+-----
+<p class="bm-form-intro">Request a facilitated workshop or training programme for your team.</p>
+<div class="bm-form-grid">
+<div class="bm-field"><label for="workshop-name">Contact name <span class="bm-required">required</span></label>[text* contact-name id:workshop-name autocomplete:name]</div>
+<div class="bm-field"><label for="workshop-role">Job title</label>[text job-title id:workshop-role autocomplete:organization-title]</div>
+<div class="bm-field"><label for="workshop-org">Organisation <span class="bm-required">required</span></label>[text* organisation id:workshop-org autocomplete:organization]</div>
+<div class="bm-field"><label for="workshop-email">Work email <span class="bm-required">required</span></label>[email* contact-email id:workshop-email autocomplete:email]</div>
+<div class="bm-field"><label for="workshop-phone">Phone</label>[tel contact-phone id:workshop-phone autocomplete:tel]</div>
+<div class="bm-field"><label for="workshop-topic">Workshop focus <span class="bm-required">required</span></label>[select* workshop-focus id:workshop-topic first_as_label "Choose a focus" "Customer Experience" "Employee Experience" "Service excellence" "Leadership" "Culture transformation" "Journey improvement" "Custom programme"]</div>
+<div class="bm-field"><label for="workshop-count">Expected participants</label>[number participant-count id:workshop-count min:1 max:10000]</div>
+<div class="bm-field"><label for="workshop-mode">Delivery mode <span class="bm-required">required</span></label>[select* delivery-mode id:workshop-mode first_as_label "Choose a mode" "In person" "Virtual" "Hybrid" "Open to recommendation"]</div>
+<div class="bm-field"><label for="workshop-date">Preferred date</label>[date preferred-date id:workshop-date min:today]</div>
+<div class="bm-field"><label for="workshop-location">Location</label>[text location id:workshop-location]</div>
+<div class="bm-field"><label for="workshop-duration">Preferred duration</label>[select duration id:workshop-duration first_as_label "Choose a duration" "60–90 minutes" "Half day" "Full day" "Multiple days" "Programme series" "Open to recommendation"]</div>
+</div>
+<div class="bm-field"><label for="workshop-needs">What should participants learn or do differently? <span class="bm-required">required</span></label>[textarea* learning-needs id:workshop-needs 20x6 maxlength:2500]</div>
+<div class="bm-field"><label for="workshop-context">Relevant organisational context</label>[textarea organisation-context id:workshop-context 20x4 maxlength:1600]</div>
+<div class="bm-field bm-field--consent">[acceptance privacy-consent] I understand this is a request subject to scope and availability, and consent as described in the <a href="/privacy-policy/">privacy notice</a>. [/acceptance]</div>
+[submit class:bm-form-submit "Request workshop options"]
+
+MAIL
+----
+To: [_site_admin_email]
+From: [_site_title] <wordpress@[_site_domain]>
+Subject: Workshop request — [workshop-focus] — [organisation]
+Additional headers:
+Reply-To: [contact-name] <[contact-email]>
+Message body:
+WORKSHOP / TRAINING REQUEST
+Contact: [contact-name], [job-title]
+Organisation: [organisation]
+Email: [contact-email]
+Phone: [contact-phone]
+Focus: [workshop-focus]
+Participants: [participant-count]
+Mode: [delivery-mode]
+Preferred date: [preferred-date]
+Location: [location]
+Duration: [duration]
+
+Learning needs:
+[learning-needs]
+
+Context:
+[organisation-context]
+
+Consent: [privacy-consent]
+Source: [_url]
+Submitted: [_date] [_time]
+
+MAIL (2)
+--------
+To: [contact-email]
+From: [_site_title] <wordpress@[_site_domain]>
+Subject: Your workshop request has been received
+Message body:
+Hello [contact-name],
+
+Thank you for requesting a [workshop-focus] workshop for [organisation]. The team will review the audience, learning needs, format, and timing before suggesting next steps.
+
+This acknowledgement does not confirm availability or scope.
+
+Regards,
+Benson Mukandiwa’s team
+
+MESSAGES
+--------
+Sender's message was sent successfully: Your workshop or training request has been received.
+Sender's message failed to send: Your request could not be sent. Please try again or use the published contact details.
+Validation errors occurred: Please review the highlighted workshop and contact details.
+Terms and conditions: Please confirm the request and privacy statement before submitting.
+

@@ -1,0 +1,69 @@
+TITLE: Individual Coaching Enquiry
+SLUG: coaching-enquiry
+
+FORM
+-----
+<p class="bm-form-intro">Share the professional or leadership outcome you want to work toward. Submission does not guarantee programme fit or availability.</p>
+<div class="bm-form-grid">
+<div class="bm-field"><label for="coaching-name">Name <span class="bm-required">required</span></label>[text* contact-name id:coaching-name autocomplete:name]</div>
+<div class="bm-field"><label for="coaching-email">Email <span class="bm-required">required</span></label>[email* contact-email id:coaching-email autocomplete:email]</div>
+<div class="bm-field"><label for="coaching-phone">Phone</label>[tel contact-phone id:coaching-phone autocomplete:tel]</div>
+<div class="bm-field"><label for="coaching-role">Current role or professional context</label>[text professional-context id:coaching-role]</div>
+<div class="bm-field"><label for="coaching-focus">Primary focus <span class="bm-required">required</span></label>[select* coaching-focus id:coaching-focus first_as_label "Choose a focus" "Leadership development" "Executive effectiveness" "Career or professional growth" "Entrepreneurship" "Personal excellence" "Customer Experience career" "Not sure yet"]</div>
+<div class="bm-field"><label for="coaching-mode">Preferred mode</label>[select preferred-mode id:coaching-mode first_as_label "No preference" "Virtual" "In person" "Hybrid"]</div>
+<div class="bm-field"><label for="coaching-start">Preferred start period</label>[select start-period id:coaching-start first_as_label "Choose a period" "Within one month" "1–3 months" "3–6 months" "Exploratory"]</div>
+</div>
+<div class="bm-field"><label for="coaching-goal">What outcome would make coaching valuable for you? <span class="bm-required">required</span></label>[textarea* coaching-goal id:coaching-goal 20x6 maxlength:2200]</div>
+<div class="bm-field"><label for="coaching-context">Anything else the team should know?</label>[textarea additional-context id:coaching-context 20x4 maxlength:1500]</div>
+<div class="bm-field bm-field--consent">[acceptance privacy-consent] I consent to the use of my information to assess and respond to this coaching enquiry, as described in the <a href="/privacy-policy/">privacy notice</a>. [/acceptance]</div>
+[submit class:bm-form-submit "Submit coaching enquiry"]
+
+MAIL
+----
+To: [_site_admin_email]
+From: [_site_title] <wordpress@[_site_domain]>
+Subject: Coaching enquiry — [coaching-focus] — [contact-name]
+Additional headers:
+Reply-To: [contact-name] <[contact-email]>
+Message body:
+COACHING ENQUIRY
+Name: [contact-name]
+Email: [contact-email]
+Phone: [contact-phone]
+Professional context: [professional-context]
+Focus: [coaching-focus]
+Preferred mode: [preferred-mode]
+Start period: [start-period]
+
+Goal:
+[coaching-goal]
+
+Additional context:
+[additional-context]
+
+Consent: [privacy-consent]
+Source: [_url]
+Submitted: [_date] [_time]
+
+MAIL (2)
+--------
+To: [contact-email]
+From: [_site_title] <wordpress@[_site_domain]>
+Subject: Your coaching enquiry has been received
+Message body:
+Hello [contact-name],
+
+Thank you for sharing your [coaching-focus] goal. The team will assess fit and availability before recommending a next step.
+
+This acknowledgement does not confirm a coaching place or engagement.
+
+Regards,
+Benson Mukandiwa’s team
+
+MESSAGES
+--------
+Sender's message was sent successfully: Your coaching enquiry has been received.
+Sender's message failed to send: Your enquiry could not be sent. Please try again or use the published contact details.
+Validation errors occurred: Please review the highlighted fields and try again.
+Terms and conditions: Please accept the privacy statement before submitting.
+

@@ -1,0 +1,19 @@
+{
+  "name": "benson-mukandiwa-wordpress",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Asset tooling for the Benson Mukandiwa WordPress theme and companion plugin.",
+  "scripts": {
+    "lint:css": "stylelint \"theme/benson-mukandiwa/assets/src/css/**/*.css\"",
+    "lint:js": "eslint \"theme/benson-mukandiwa/assets/src/js/**/*.js\"",
+    "build:images": "node tools/build-responsive-images.cjs",
+    "test": "npm run lint:css && npm run lint:js"
+  },
+  "devDependencies": {
+    "@wordpress/eslint-plugin": "^22.0.0",
+    "eslint": "^9.0.0",
+    "sharp": "^0.35.3",
+    "stylelint": "^16.0.0",
+    "stylelint-config-standard": "^36.0.0"
+  }
+}
