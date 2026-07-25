@@ -1,6 +1,6 @@
 # Benson Mukandiwa Parent Theme
 
-Version 0.1.0 is the Phase 3 foundation of the production parent theme.
+Version 1.0.6 is the production parent theme.
 
 ## Features
 

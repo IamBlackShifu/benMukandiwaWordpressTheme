@@ -2,7 +2,7 @@
 
 BM Core owns portable site content and operational settings for the Benson Mukandiwa platform.
 
-## Included in version 0.1.0
+## Included in version 1.0.6
 
 - Services, books, speaking topics, testimonials, organisations, recognitions, and media post types.
 - Audience, industry, book theme, media format, and recognition type taxonomies.
@@ -23,4 +23,4 @@ BM Core owns portable site content and operational settings for the Benson Mukan
 [bm_booking_options]
 ```
 
-All proof-bearing records should remain `Approval required` until the client has approved the wording, source, and display rights.
+The bundled demo content and media are approved for publication. Verification links should still be maintained when recognitions or credentials change.

@@ -1,12 +1,13 @@
 {
   "name": "benson-mukandiwa-wordpress",
-  "version": "0.1.0",
+  "version": "1.0.6",
   "private": true,
   "description": "Asset tooling for the Benson Mukandiwa WordPress theme and companion plugin.",
   "scripts": {
     "lint:css": "stylelint \"theme/benson-mukandiwa/assets/src/css/**/*.css\"",
     "lint:js": "eslint \"theme/benson-mukandiwa/assets/src/js/**/*.js\"",
     "build:images": "node tools/build-responsive-images.cjs",
+    "build:release": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/build-release.ps1",
     "test": "npm run lint:css && npm run lint:js"
   },
   "devDependencies": {
