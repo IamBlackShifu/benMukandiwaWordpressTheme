@@ -29,17 +29,27 @@ final class Shortcodes {
 	}
 
 	public static function grid( array $atts = array() ): string {
-		$atts = shortcode_atts( array( 'type' => 'bm_service', 'limit' => 6, 'featured' => '', 'verified' => 'false', 'columns' => 3 ), $atts, 'bm_content_grid' );
+		$atts = shortcode_atts( array( 'type' => 'bm_service', 'limit' => 6, 'featured' => '', 'verified' => 'false', 'columns' => 3, 'paginate' => 'false', 'page_var' => 'bm_page' ), $atts, 'bm_content_grid' );
 		$allowed = array_keys( Post_Types::TYPES ); $type = in_array( $atts['type'], $allowed, true ) ? $atts['type'] : 'bm_service';
 		$meta_query = array();
 		if ( 'true' === $atts['featured'] ) { $meta_query[] = array( 'key' => '_bm_featured', 'value' => 1, 'compare' => '=' ); }
 		if ( 'true' === $atts['verified'] ) { $meta_query[] = array( 'key' => '_bm_verification_status', 'value' => 'verified', 'compare' => '=' ); }
-		$query = new \WP_Query( array( 'post_type' => $type, 'posts_per_page' => min( 24, max( 1, absint( $atts['limit'] ) ) ), 'post_status' => 'publish', 'no_found_rows' => true, 'meta_query' => $meta_query, 'orderby' => array( 'menu_order' => 'ASC', 'date' => 'DESC' ) ) );
+		$paginate = 'true' === $atts['paginate'];
+		$page_var = sanitize_key( $atts['page_var'] ) ?: 'bm_page';
+		$current_page = $paginate && isset( $_GET[ $page_var ] ) ? max( 1, absint( wp_unslash( $_GET[ $page_var ] ) ) ) : 1;
+		$query = new \WP_Query( array( 'post_type' => $type, 'posts_per_page' => min( 48, max( 1, absint( $atts['limit'] ) ) ), 'paged' => $current_page, 'post_status' => 'publish', 'no_found_rows' => ! $paginate, 'meta_query' => $meta_query, 'orderby' => array( 'menu_order' => 'ASC', 'date' => 'DESC' ) ) );
 		if ( ! $query->have_posts() ) { return current_user_can( 'edit_posts' ) ? '<p class="bm-core-empty">' . esc_html__( 'No matching BM content is published yet.', 'bm-core' ) . '</p>' : ''; }
 		wp_enqueue_style( 'bm-core-public' ); ob_start();
 		echo '<div class="bm-core-grid bm-core-grid--' . esc_attr( min( 4, max( 1, absint( $atts['columns'] ) ) ) ) . '">';
 		while ( $query->have_posts() ) { $query->the_post(); self::card( $type ); }
-		echo '</div>'; wp_reset_postdata(); return (string) ob_get_clean();
+		echo '</div>';
+		if ( $paginate && $query->max_num_pages > 1 ) {
+			$base = remove_query_arg( $page_var );
+			echo '<nav class="navigation pagination bm-core-pagination" aria-label="' . esc_attr__( 'Content pages', 'bm-core' ) . '"><div class="nav-links">';
+			echo wp_kses_post( paginate_links( array( 'base' => esc_url_raw( add_query_arg( $page_var, '%#%', $base ) ), 'format' => '', 'current' => $current_page, 'total' => (int) $query->max_num_pages, 'prev_text' => esc_html__( 'Previous', 'bm-core' ), 'next_text' => esc_html__( 'Next', 'bm-core' ) ) ) );
+			echo '</div></nav>';
+		}
+		wp_reset_postdata(); return (string) ob_get_clean();
 	}
 
 	private static function card( string $type ): void {
@@ -54,7 +64,12 @@ final class Shortcodes {
 		if ( 'bm_recognition' === $type ) { $issuer = get_post_meta( get_the_ID(), '_bm_issuing_body', true ); $year = get_post_meta( get_the_ID(), '_bm_year', true ); if ( $issuer || $year ) { echo '<p class="bm-core-card__meta">' . esc_html( trim( $issuer . ' · ' . $year, ' ·' ) ) . '</p>'; } }
 		the_title( '<h3 class="bm-core-card__title"><a href="' . esc_url( $url ) . '"' . $external . '>', '</a></h3>' );
 		if ( ! $is_book ) {
-		echo '<div class="bm-core-card__excerpt">'; the_excerpt(); echo '</div><a class="bm-core-card__link" href="' . esc_url( get_permalink() ) . '">' . esc_html__( 'Explore', 'bm-core' ) . ' <span aria-hidden="true">→</span></a>';
+			echo '<div class="bm-core-card__excerpt">'; the_excerpt();
+			if ( $source_url ) {
+				echo '</div><a class="bm-core-card__link" href="' . esc_url( $source_url ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Read the full story', 'bm-core' ) . ' <span aria-hidden="true">&nearr;</span></a>';
+			} else {
+				echo '</div><a class="bm-core-card__link" href="' . esc_url( get_permalink() ) . '">' . esc_html__( 'Explore', 'bm-core' ) . ' <span aria-hidden="true">&rarr;</span></a>';
+			}
 		} else {
 			echo '<a class="bm-core-card__link" href="' . esc_url( $url ) . '"' . $external . '>' . esc_html__( 'Get a Copy', 'bm-core' ) . ' <span aria-hidden="true">&rarr;</span></a>';
 		}

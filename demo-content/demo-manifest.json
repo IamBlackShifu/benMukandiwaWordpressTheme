@@ -3,7 +3,7 @@
   "package": "benson-mukandiwa-phase-8",
   "importer": "BM Core > Tools > BM Demo Setup",
   "runtime": {"wordpress": ">=6.7", "php": ">=8.1", "requiredPlugin": "bm-core", "recommendedPlugins": ["elementor", "contact-form-7"]},
-  "content": {"pages": 15, "services": 8, "books": 11, "speakingTopics": 4, "mediaFeatures": 7, "recognitions": 18, "governancePlaceholders": 2, "menus": 3, "footerWidgets": 2, "contactForms": 7, "elementorTemplates": 13, "approvedMedia": 18},
+  "content": {"pages": 15, "services": 8, "books": 28, "publishedBookCount": 29, "speakingTopics": 4, "mediaFeatures": 11, "recognitions": 26, "governancePlaceholders": 2, "menus": 3, "footerWidgets": 2, "contactForms": 7, "elementorTemplates": 13, "approvedMedia": 18},
   "behaviour": {"idempotent": true, "updatesOwnedDemoContent": true, "publishesApprovedText": true, "importsApprovedClientImages": true, "keepsThirdPartyPlaceholdersDraft": true},
   "separateImports": {"elementor": "elementor/templates-manifest.json", "contactForm7": "contact-form-7/forms-manifest.json", "clientImages": "../client-assets/images/optimized/manifest.json"}
 }

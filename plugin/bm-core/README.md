@@ -2,7 +2,7 @@
 
 BM Core owns portable site content and operational settings for the Benson Mukandiwa platform.
 
-## Included in version 1.0.6
+## Included in version 1.0.7
 
 - Services, books, speaking topics, testimonials, organisations, recognitions, and media post types.
 - Audience, industry, book theme, media format, and recognition type taxonomies.

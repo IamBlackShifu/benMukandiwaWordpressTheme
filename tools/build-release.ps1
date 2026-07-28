@@ -4,7 +4,7 @@ param()
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
 $release = Join-Path $root 'release'
-$version = '1.0.6'
+$version = '1.0.7'
 
 $packages = @(
     @{
@@ -51,16 +51,40 @@ try {
             throw "Package $($package.Name) is missing $($package.Required)."
         }
 
-        $zip = Join-Path $release "$($package.Name)-$version.zip"
-        Compress-Archive -LiteralPath $componentRoot -DestinationPath $zip -CompressionLevel Optimal
-
         Add-Type -AssemblyName System.IO.Compression.FileSystem
+        Add-Type -AssemblyName System.IO.Compression
+
+        $zip = Join-Path $release "$($package.Name)-$version.zip"
+        $archive = [System.IO.Compression.ZipFile]::Open(
+            $zip,
+            [System.IO.Compression.ZipArchiveMode]::Create
+        )
+        try {
+            Get-ChildItem -LiteralPath $componentRoot -Recurse -File |
+                ForEach-Object {
+                    $relativePath = $_.FullName.Substring($componentRoot.Length).TrimStart('\', '/')
+                    $entryName = ($package.Name + '/' + $relativePath.Replace('\', '/'))
+                    [System.IO.Compression.ZipFileExtensions]::CreateEntryFromFile(
+                        $archive,
+                        $_.FullName,
+                        $entryName,
+                        [System.IO.Compression.CompressionLevel]::Optimal
+                    ) | Out-Null
+                }
+        }
+        finally {
+            $archive.Dispose()
+        }
+
         $archive = [System.IO.Compression.ZipFile]::OpenRead($zip)
         try {
             $expected = "$($package.Name)/$($package.Required)"
-            $entries = $archive.Entries.FullName -replace '\\', '/'
+            $entries = $archive.Entries.FullName
             if ($entries -notcontains $expected) {
                 throw "$([System.IO.Path]::GetFileName($zip)) has an invalid root; expected $expected."
+            }
+            if ($entries | Where-Object { $_.Contains('\') }) {
+                throw "$([System.IO.Path]::GetFileName($zip)) contains non-portable backslash entry paths."
             }
         }
         finally {

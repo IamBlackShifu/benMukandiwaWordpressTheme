@@ -3,7 +3,7 @@
  * Plugin Name: BM Core
  * Plugin URI: https://infinitylinesofcode.com/
  * Description: Portable content, verification governance, shortcodes, schema, and Elementor integration for Benson Mukandiwa.
- * Version: 1.0.6
+ * Version: 1.0.7
  * Requires at least: 6.7
  * Requires PHP: 8.1
  * Author: Infinity Lines of Code (Pvt) Ltd
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'BM_CORE_VERSION', '1.0.6' );
+define( 'BM_CORE_VERSION', '1.0.7' );
 define( 'BM_CORE_FILE', __FILE__ );
 define( 'BM_CORE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'BM_CORE_URL', plugin_dir_url( __FILE__ ) );

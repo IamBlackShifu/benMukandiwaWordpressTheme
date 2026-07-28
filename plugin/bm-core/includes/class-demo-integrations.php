@@ -18,6 +18,10 @@ final class Demo_Integrations {
 			'cx_africa_awards' => 'benson-mukandiwa-gulf-cx-awards-portrait',
 			'cem_africa_johannesburg' => 'benson-mukandiwa-seamless-africa-panel',
 			'mining_sector_growth' => 'benson-mukandiwa-training-session',
+			'megafest_accolades' => 'benson-mukandiwa-corporate-recognition-event',
+			'bulawayo_customer_service' => 'benson-mukandiwa-training-session',
+			'impact_stories_global_recognition' => 'benson-mukandiwa-gulf-cx-awards-portrait',
+			'maz_leadership_profile' => 'benson-mukandiwa-conference-panel',
 		);
 		$alts = array(
 			'benson-mukandiwa-executive-portrait-hero' => 'Benson Mukandiwa in a formal executive portrait',
